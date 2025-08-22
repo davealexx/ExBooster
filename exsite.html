@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExoBooster</title>
+  <link rel="stylesheet" href="styleexo.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  
+  <style>
+    .bex{
+      @media(max-width:430px){
+        padding-bottom: 30px;
+        border-bottom: 2px solid #ff00ff;
+      }    
+    }
+
+    .solid{
+      @media(min-width:430px){
+        border-left: 2px solid #ff00ff;
+        border-right: 2px solid #ff00ff;
+      }  
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-light bg-white shadow sticky-top px-3">
+    <div class="container-fluid d-flex justify-content-between align-items-center p-0">
+
+      <div class="d-flex align-items-center">
+
+        <button class="btn p-0 me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#exoMenu">
+          <i class="bi bi-list" style="font-size: 24px;"></i>
+        </button>
+
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <!-- <img src="logo-QMp-UWM8.svg" alt="ExoBooster" height="28" class="me-1"> -->
+          <span class="fw-bold">EXO</span><span class="fw-bold text-dark">BOOSTER</span>
+        </a>
+      </div>
+
+
+      <div class="d-flex align-items-center gap-2">
+        <a href="#"><button class="btn btn-sm btn-outline-success">+ 0 NGN</button></a>
+        <div class="dropdown">
+          <button class="btn btn-sm btn-outline-dark dropdown-toggle" data-bs-toggle="dropdown">EN</button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#">French</a></li>
+            <li><a class="dropdown-item" href="#">English</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="exoMenu">
+    <div class="offcanvas-header">
+
+      <a href="" class="navbar-brand">
+        <span class="fw-bold">EXO</span><span class="fw-bold text-dark">BOOSTER</span>
+      </a>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="list-unstyled">
+        <li><a href="#" class="nav-link py-2">Home</a></li>
+        <li><a href="#" class="nav-link py-2">Orders</a></li>
+        <li><a href="#" class="nav-link py-2">Wallet</a></li>
+        <li><a href="#" class="nav-link py-2">Referral Program</a></li>
+        <li><a href="#" class="nav-link py-2">Account</a></li>
+        <li><a href="#" class="nav-link py-2">Privacy Policy</a></li>
+        <li><a href="#" class="nav-link py-2">Support</a></li>
+        <li><a href="#" class="nav-link py-2">API</a></li>
+      </ul>
+      <button class="btn btn-danger w-100 mt-3">SIGN OUT</button>
+    </div>
+  </div>
+  </nav>
+
+  <main class="container mt-4">
+    <section class="bg-light-pink text-center py-4">
+      <h5 class="fw-bold mb-4">PICK YOUR TARGET SOCIAL MEDIA:</h5>
+      <div class="d-flex justify-content-center flex-wrap gap-3">
+        <img src="image/tiktok_logo_200x200_cu8npx.png" class="social-icon" alt="TikTok">
+        <img src="image/Instagram_logo_200x200_nvmthj.webp" class="social-icon" alt="Instagram">
+        <img src="image/facebook_logo_200x200_xjsrkd.webp" class="social-icon" alt="Facebook">
+        <img src="image/telegram_logo_200x200_t1h0ym.webp" class="social-icon" alt="Telegram">
+        <img src="image/twitter-x-logo-png_seeklogo-492396_w2qodz.png" class="social-icon" alt="X">
+        <img src="image/Youtube_logo_sdigm4.png" class="social-icon" alt="YouTube">
+        <img src="image/WhatsApp_icon-min_qj2pv0.png" class="social-icon" alt="WhatsApp">
+        <img src="image/1660571-200_dtc8a5.png" class="social-icon" alt="More">
+      </div>
+    </section>
+  </main>
+  <div class="container my-4">
+    <label for="service" class="form-label fw-bold">Service:</label>
+    <select id="service" class="form-select">
+      <option selected>Select your services</option>
+      <option>Followers</option>
+      <option>Likes</option>
+      <option>Views</option>
+    </select>
+    <div class="mb-3">
+      <label for="type" class="form-label"><strong>Type:</strong></label>
+      <select class="form-select" id="type">
+        <option>Average Quality Followers</option>
+        <option>High Quality Followers</option>
+        <option>Real Active Followers</option>
+      </select>
+    </div>
+
+
+    <div class="mb-3">
+      <label for="link" class="form-label"><strong>Tiktok account link:</strong></label>
+      <input type="url" class="form-control" id="link" placeholder="Paste your TikTok account link">
+    </div>
+
+
+    <div class="mb-3">
+      <label for="quantity" class="form-label"><strong>Quantity:</strong></label>
+      <input type="number" class="form-control" id="quantity" placeholder="Enter quantity">
+      <div class="form-text">(Min: 100 - Max: 1,000,000)</div>
+    </div>
+
+
+    <div class="mb-3">
+      <p><strong>Price:</strong> <span class="badge bg-success">0 NGN</span></p>
+      <p class="text-muted">(2996 NGN / 1k Followers)</p>
+    </div>
+
+
+    <div class="mb-3">
+      <label for="time" class="form-label"><strong>Average completion time:</strong></label>
+      <input type="text" class="form-control" id="time" value="2 Hours" readonly>
+    </div>
+
+
+  </div>
+  </div>
+  <div class="container my-4 hide">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+
+        <!-- Notes Section -->
+        <div class="p-4 rounded shadow-sm bg-white border">
+          <h5 class="fw-bold mb-3">Note:</h5>
+          <ol class="ps-3">
+            <li id="tiktok"><strong>IF YOU HAVE PURCHASED TIKTOK FOLLOWERS ALREADY AND WANT TO PURCHASE AGAIN</strong> , MAKE SURE
+              YOUR PREVIOUS ORDER IS COMPLETED ALREADY !!!</li>
+            <li class="make">Make sure the TikTok account is not private, and don't change the account username while followers are
+              being added!</li>
+            <li>Almost no drop in followers!</li>
+            <li>Average quality means a shorter guarantee length, semi-real looking accounts/engagements, and average
+              drops.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EMQUIRY SECTION START -->
+
+  <div class="m-4 p-5" style="background-color: #ffe6f7; border-radius: 5px;">
+    <div class="row">
+    <div class="col-md-4 mb-5 bex">
+      <p class="text-center">
+        Don't know how to use this service? <br>
+        Watch this video:
+        <a href="#" class="fw-bold text-decoration-none" style="color: #ff00ff;">Tutorial</a>
+      </p>
+
+      <!-- Purchase Button -->
+      <!-- <a style="text-decoration: none; margin-bottom: 10px;" href="#"> -->
+        <div class="d-flex justify-content-center">
+          <button class="btn btn-success btn-lg px-5 fw-bold">PURCHASE</button>
+        </div>
+      <!-- </a> -->
+    </div>
+
+    <div class="col-md-4 text-center mb-5 bex solid">
+      <p class="mb-3">Need help using the Exo Booster website?<br>
+        Watch this video:
+        <a href="#" style="text-decoration: none;">
+          <strong style="color: #ff00dd;">Guide</strong></a>
+      </p>
+        <!-- <button class="guidebtt">
+         Change Things
+      </button> -->
+    </div>
+
+    <div class="col-md-4 text-center">
+      <p class="mb-3">
+        Have an android phone?<br>
+        Checkout the Exo Booster app:
+      </p>
+      <button style="background-color: #ff00dd; border: none; border-radius: 10px;" class="guidebtt">
+        <a href="#" class="btn btn-pink text-white px-4 py-2 fw-bolder">
+          <i class="bi bi-download me-2 "></i> DOWNLOAD
+        </a>
+      </button>
+    </div>
+
+    </div>
+  </div>
+
+  <!-- END OF EMQUIRY SECTION -->
+
+  <div style="text-align: center; margin: 20px 0;">
+  </div>
+
+  <footer class="text-center text-white py-4" style="background-color: #2b2b2b;">
+    <div class="container">
+      <p>
+        <a href="#" style="color: #ff00dd; text-decoration: none;" class="text-pink fw-bold me-3">Contact Us</a> |
+        <a href="#" style="color: #ff00dd; text-decoration: none;" class="text-pink fw-bold ms-3">Privacy Policy</a>
+      </p>
+      <p class="mb-1">© 2025 Exo Booster. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="javascript/script.js"></script>
+
+</body>
+
+</html>
